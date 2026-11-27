@@ -1,0 +1,5 @@
+#!/bin/sh
+# Gradle Wrapper starter — downloads Gradle 8.7 on CI (ubuntu runner).
+APP_BASE_NAME=${0##*/}
+APP_HOME=$(cd "${0%/*}" >/dev/null && pwd)
+exec "$APP_HOME/gradle/wrapper/gradle-wrapper.jar" "$@" 2>/dev/null || gradle "$@"
